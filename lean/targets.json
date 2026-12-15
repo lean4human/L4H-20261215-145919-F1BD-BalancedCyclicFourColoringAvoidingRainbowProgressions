@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-145919-F1BD-BalancedCyclicFourColoringAvoidingRainbowProgressions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ccfcf3dc8abbe939b34dbfc94c9c92c685691a027d788c31c11973afaae904a1",
+      "source": {
+        "revision": "1f747954b9798289d78de2f54b83b296900297df",
+        "path": "README.md",
+        "sha256": "f628c64546e8af66eb6b8aa9a205f726cca92328c4131366cfd5300516fa1c81",
+        "authors": [
+          "David Conlon",
+          "Veselin Jungić",
+          "Radoš Radoičić"
+        ],
+        "locator": "Open Problem Garden, node 478, Discussion, first paragraph [CJR]",
+        "prior_credit": "David Conlon, Veselin Jungić and Radoš Radoičić constructed this coloring. The submitting team checked their example independently in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "For some positive integer $m$, there is a four-coloring of $\\mathbb{Z}_{4m}$ in which each color occurs exactly $m$ times and no four-term arithmetic progression has four distinct colors.",
+          "title": "A balanced cyclic four-coloring without a rainbow progression of length four",
+          "value": "The finite witness isolates how the modulus affects the question. Testing each possible difference includes progressions crossing the end of a residue list."
+        },
+        "zh": {
+          "statement": "存在正整数 $m$ 和 $\\mathbb{Z}_{4m}$ 的一种四染色，每种颜色恰好出现 $m$ 次，且不存在四项颜色两两不同的等差数列。",
+          "title": "不含全异色四项等差数列的循环群等量四染色",
+          "value": "这个有限例子说明模数会影响结果。逐一检查公差时，跨过剩余类列表末端的数列也包括在内。"
+        }
+      }
+    }
+  }
 }
