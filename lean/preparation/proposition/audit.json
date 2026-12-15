@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "参数为一时模数为四，等差数列可遍历全群，但不要求它给出反例。",
+      "clause": "modulus",
+      "conclusion": "每个代表按四倍参数取模后用于颜色计数或等差数列检测。",
+      "definitions": "自然数范围从零到四倍参数减一，恰代表整个循环群。",
+      "dependencies": "范围与取模使用完全相同的模数，防止跨界取色错误。",
+      "hypotheses": "参数为正使得模数非零，并且允许所需的合数情形。",
+      "nonvacuity": "参数为六产生二十四个互不相同的剩余类代表。",
+      "quantifiers": "对正整数参数给定的四倍模数选取一个循环染色。",
+      "scope_and_credit": "讨论段落只要求某个四的正倍数，未附加素数限制。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "不需要每个参数均成功，最小正参数失败也无影响。",
+      "clause": "existence",
+      "conclusion": "同一着色要同时满足等量计数与全异色等差数列不存在。",
+      "definitions": "仅限标准剩余类上的值影响计数与等差数列判定。",
+      "dependencies": "显式染色可用模二十四的周期函数延拓到自然数。",
+      "hypotheses": "参数正排除空着色使所有类大小都为零的情形。",
+      "nonvacuity": "手稿第四页给出参数六的分割，四类各有六个代表。",
+      "quantifiers": "先选一个正整数参数，再选从自然数到四元标签的函数。",
+      "scope_and_credit": "对应讨论中存在的例子，未将单个例子提升为全称命题。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "加总四个基数等于整个群的阶，没有向上或向下舍入。",
+      "clause": "equal",
+      "conclusion": "每种标签均出现参数次，因而各类非空且覆盖全域。",
+      "definitions": "筛选余数后计数得到颜色类大小，四类大小相同。",
+      "dependencies": "函数的单值性和标签相等的可判定性支持有限筛选。",
+      "hypotheses": "同一正整数同时作为类大小及四分之一的群阶。",
+      "nonvacuity": "所列四类互不重叠，各六个元素，总数二十四。",
+      "quantifiers": "四元有限类型中的所有标签均分别要求精确出现次数。",
+      "scope_and_credit": "此处是讨论中的等量条件，与大素数问题的近等量不同。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若公差的加法阶不足四，重复位置本身已排除全异色。",
+      "clause": "avoidance",
+      "conclusion": "每条合法的四项等差数列都含有一对相同颜色。",
+      "definitions": "被否定的谓词包含等差数列起点、公差范围和六个颜色比较。",
+      "dependencies": "引文第三节列出颜色类，并按公差分类核验该着色。",
+      "hypotheses": "不要求颜色函数单调或对所有模数统一地选取。",
+      "nonvacuity": "独立遍历二十四个起点和二十三个公差，没有四种颜色同时出现。",
+      "quantifiers": "对所选函数否定存在见证，覆盖所有起点和非零公差。",
+      "scope_and_credit": "排除的是全异色数列，未排除允许颜色重复的数列。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "比较包括首末两项，末项也必须与中间两项区分。",
+      "clause": "length",
+      "conclusion": "只有这四项全部成对异色才构成被排除的见证。",
+      "definitions": "取连续四个位置，下标依次为零、一、二、三。",
+      "dependencies": "比较只需四个自然数下标，模数影响位置而不影响长度。",
+      "hypotheses": "每个位置由同一起点和同一非零公差指定。",
+      "nonvacuity": "公差一可产生四个不同的位置，条件并非空真。",
+      "quantifiers": "下标对满足前者较小且后者小于四，正好六对。",
+      "scope_and_credit": "手稿与原讨论都固定长度四，不涉及更长数列。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "模二十四以二十三为起点公差一时，第二项回到零。",
+      "clause": "cyclic",
+      "conclusion": "所有模等差数列均参与全异色检查，覆盖循环而非线性取值。",
+      "definitions": "每一项先在自然数计算线性组合再取模得到剩余类。",
+      "dependencies": "手稿对模二十四的四类赋色，取模再读值与表格相符。",
+      "hypotheses": "非零公差允许跨越代表区间的端点及逆向遍历。",
+      "nonvacuity": "独立计数中十八条用一色，一百五十六条用两色，三百七十八条用三色。",
+      "quantifiers": "起点小于群阶，公差从一取到群阶减一。",
+      "scope_and_credit": "引文第三页和第四至五页明确支持循环群实例，不依赖区间推论。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "421c97e2f5dce6cfc7eec89d6d97ba85873eec7aaedcf88b2300ea6d799c22b8",
+  "repository": "lean4human/L4H-20261215-145919-F1BD-BalancedCyclicFourColoringAvoidingRainbowProgressions",
+  "reviewer_operation": "site-review-CgifjTn9V3ot3N4rxhtaVH9iB1fonfoZREahdYxf8RE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "讨论段落主张阶数为四的某个正倍数的循环群存在等量四色染色，且没有全异色四项等差数列。逐项核对了模数、等量计数、存在量词、对等差数列存在性取否定和原引文出处，独立复算了二十四阶例子。",
+  "source_digest": "f628c64546e8af66eb6b8aa9a205f726cca92328c4131366cfd5300516fa1c81",
+  "target_id": "proposition"
+}
